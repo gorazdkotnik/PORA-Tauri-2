@@ -154,6 +154,4 @@ Zahtevnost: n je dolžina besedila v bajtih. `text::inspect` je O(n) po času in
 
 Uporaba: lokalna orodja za datoteke, pripomočki v sistemski vrstici, interna orodja v podjetju, urejevalniki brez povezave, programi za serijska vrata ali tiskalnike, razvijalska orodja, upravitelji gesel, aplikacije za računalnik in telefon ([primeri](https://github.com/tauri-apps/awesome-tauri/blob/c625de266743519d82105ff42ea46528769ec3df/README.md)).
 
-V lastnem projektu Taurija še nisem uporabil. Ideja je majhno namizno orodje za projekt TriFlow, ki bi z ukazom, podobnim `inspect_text`, prebralo shranjene lokacije.
-
 Preizkušeno na macOS 27 (M2 Pro), Rust 1.100.1, Tauri 2.13.0. Na Windows in Linuxu ne.
