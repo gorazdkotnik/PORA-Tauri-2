@@ -10,11 +10,6 @@ body {
   margin: 30px auto;
 }
 
-h1 {
-  color: #2c3e50;
-  margin-bottom: 5px;
-}
-
 .panels {
   display: flex;
   gap: 20px;
