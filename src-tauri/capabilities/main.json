@@ -1,0 +1,6 @@
+{
+  "identifier": "main",
+  "description": "Allow the local main window to inspect text.",
+  "windows": ["main"],
+  "permissions": ["allow-inspect-text"]
+}

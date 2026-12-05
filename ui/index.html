@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="sl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Text Inspector</title>
+    <link rel="stylesheet" href="./style.css">
+    <script type="module" src="./main.js"></script>
+  </head>
+  <body>
+    <main class="workspace">
+      <header>
+        <p class="eyebrow">PORA <span>∙</span> Tauri 2</p>
+        <h1>Text Inspector</h1>
+        <p class="intro">Preglej, kako Rust vidi tvoje besedilo.</p>
+      </header>
+
+      <div class="panels">
+        <form class="panel" id="inspect-form">
+          <label for="text">Vhodno besedilo</label>
+          <textarea id="text" rows="5" spellcheck="false" aria-describedby="limit">A🙂č
+Rust</textarea>
+          <p class="hint" id="limit">Največ 16 KiB v UTF-8.</p>
+          <button id="submit" type="submit">Analiziraj v Rustu <span aria-hidden="true">↗</span></button>
+        </form>
+
+        <section class="panel result" aria-labelledby="result-title" aria-busy="false">
+          <h2 id="result-title">Rezultat iz backenda</h2>
+          <dl>
+            <div><dt>Bajti v UTF-8</dt><dd id="bytes">—</dd></div>
+            <div><dt>Unicode skalarne vrednosti</dt><dd id="scalars">—</dd></div>
+            <div><dt>Vrstice</dt><dd id="lines">—</dd></div>
+          </dl>
+          <p class="host" id="host">Nativni proces se prikaže po analizi.</p>
+        </section>
+      </div>
+
+      <p class="status" id="status" role="status"></p>
+    </main>
+  </body>
+</html>

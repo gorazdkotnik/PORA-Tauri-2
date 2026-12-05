@@ -1,0 +1,39 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  color: #1e2923;
+  background: #ecf1e9;
+  font-synthesis: none;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+.workspace { margin: 0 auto; max-width: 920px; padding: clamp(24px, 7vw, 64px); }
+header { margin-bottom: 30px; }
+.eyebrow { margin: 0 0 9px; color: #42694e; font-size: .82rem; font-weight: 700; letter-spacing: .08em; }
+.eyebrow span { margin: 0 .15em; }
+h1 { margin: 0; font-size: clamp(2.5rem, 7vw, 4rem); letter-spacing: -.075em; line-height: 1.06; }
+.intro { color: #506058; margin: 11px 0 0; font-size: 1.07rem; }
+.panels { display: grid; grid-template-columns: 1.1fr 1fr; gap: 16px; }
+.panel { padding: 22px; border: 1px solid #d1dbce; border-radius: 14px; background: #fafcf8; }
+label, h2 { display: block; margin: 0 0 13px; color: #294638; font-size: 1rem; font-weight: 700; }
+textarea { display: block; width: 100%; min-height: 105px; max-height: 300px; padding: 12px; resize: vertical; background: #f0f4ee; border: 1px solid #c8d6c9; border-radius: 8px; color: #172d22; font: 1rem/1.45 ui-monospace, monospace; }
+.hint, .host, .status { color: #506058; font-size: .83rem; }
+.hint { margin: 7px 0 13px; }
+button { background: #23543b; border: 0; border-radius: 8px; color: white; font: inherit; font-size: .9rem; font-weight: 650; cursor: pointer; padding: 10px 13px; }
+button span { margin-left: 4px; }
+button:hover:not(:disabled) { background: #18412c; }
+button:disabled { opacity: .54; cursor: default; }
+:focus-visible { outline: 2px solid #24724e; outline-offset: 3px; }
+dl { margin: 0; }
+dl div { min-height: 47px; display: flex; align-items: center; justify-content: space-between; gap: 12px; border-bottom: 1px solid #e0e8de; }
+dt { font-size: .91rem; }
+dd { margin: 0; color: #23543b; font: 700 1.36rem ui-monospace, monospace; }
+.host { margin: 16px 0 0; overflow-wrap: anywhere; font-family: ui-monospace, monospace; }
+.status { min-height: 1.3em; margin: 12px 0 0; }
+.status.error { color: #a32320; }
+
+@media (max-width: 630px) {
+  .panels { grid-template-columns: 1fr; }
+  .workspace { padding: 24px 18px; }
+}
